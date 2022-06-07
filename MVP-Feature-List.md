@@ -41,3 +41,4 @@
  * Category filtering of gigs
  * Search functionality
  * Different price tiers on gigs with varying levels of services provided.
+ * User Profile page to display active gigs and orders, as well as other basic information.
