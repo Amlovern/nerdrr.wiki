@@ -18,3 +18,6 @@ API routes that return JSON and that will be used be the frontend routes for acc
 
 ## [Frontend Routes]
 Routes that return an HTML page that the user can interact with.
+
+## [Wireframes]
+Pictures of the site that this site will be based on.
