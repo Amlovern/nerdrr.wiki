@@ -1,5 +1,8 @@
 # Database Schema
 
+![](https://user-images.githubusercontent.com/97067452/172445410-bd0e1556-b28d-449f-936e-4d1c1093ce73.png)
+
+
 ## database.io code
 Table users {
   id int [pk, increment] // auto-increment
