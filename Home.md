@@ -16,11 +16,5 @@ List of user stories for each feature and their respective acceptance criteria.
 ## [Database Schema](https://github.com/Amlovern/fiverr-capstone/wiki/Database-Schema)
 Schema of the PostgresQL database.
 
-## [API Documentation]
-API routes that return JSON and that will be used be the frontend routes for accessing the database from the backend.
-
-## [Frontend Routes]
-Routes that return an HTML page that the user can interact with.
-
-## [Wireframes]
+## [Wireframes](https://github.com/Amlovern/fiverr-capstone/wiki/Wireframes)
 Pictures of the site that this site will be based on.
