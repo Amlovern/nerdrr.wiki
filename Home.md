@@ -10,7 +10,7 @@ This will be based off of [Fiverr](https://www.fiverr.com/).
 ## [Feature List](https://github.com/Amlovern/fiverr-capstone/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP.
 
-## [User Stories and Acceptance Criteria]
+## [User Stories and Acceptance Criteria](https://github.com/Amlovern/fiverr-capstone/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria.
 
 ## [Database Schema](https://github.com/Amlovern/fiverr-capstone/wiki/Database-Schema)
