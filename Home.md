@@ -7,7 +7,7 @@ This will be based off of [Fiverr](https://www.fiverr.com/).
   - Users will be able to list their own gigs, providing information about the gig as well as setting their own price point.
   - Users will be able to view curated lists of gigs based on categories, which are assigned to the gig during the creation process.
 
-## [Feature List]
+## [Feature List](https://github.com/Amlovern/fiverr-capstone/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP.
 
 ## [User Stories and Acceptance Criteria]
