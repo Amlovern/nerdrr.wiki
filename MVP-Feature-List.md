@@ -40,3 +40,4 @@
 ## 7. Bonus Features
  * Category filtering of gigs
  * Search functionality
+ * Different price tiers on gigs with varying levels of services provided.
